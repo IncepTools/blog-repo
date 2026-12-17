@@ -52,3 +52,20 @@ This repo contains multiple blogs focused on **real-world applications of AI, LL
 ---
 
 Stay tuned for more **AI infrastructure blogs** and **real-world implementation guides** — spanning **LLMs**, **frontend frameworks**, and **scalable system design**.
+
+
+---
+
+<div align="center">
+
+<a href="https://github.com/DataDack">
+<img src="https://raw.githubusercontent.com/IncepTools/brand/main/sponsor/sponsored-by-datadack-900.png#gh-light-mode-only" alt="Sponsored by DataDack" height="56">
+<img src="https://raw.githubusercontent.com/IncepTools/brand/main/sponsor/sponsored-by-datadack-dark-900.png#gh-dark-mode-only" alt="Sponsored by DataDack" height="56">
+</a>
+
+<sub>
+
+An <a href="https://github.com/IncepTools">IncepTools</a> project &middot; <a href="https://www.datadack.com">datadack.com</a> &middot; <a href="https://github.com/DataDack">github.com/DataDack</a>
+
+</sub>
+</div>
