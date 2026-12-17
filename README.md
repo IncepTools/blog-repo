@@ -54,6 +54,17 @@ This repo contains multiple blogs focused on **real-world applications of AI, LL
 Stay tuned for more **AI infrastructure blogs** and **real-world implementation guides** — spanning **LLMs**, **frontend frameworks**, and **scalable system design**.
 
 
+
+## License
+
+The written content of this repository is licensed under
+[CC BY 4.0](LICENSE) — you may share and adapt it, including commercially, so
+long as you give credit. Code samples embedded in the posts may be used under
+the MIT licence.
+
+The IncepTools and DataDack names and logos are trademarks and are not covered
+by that licence.
+
 ---
 
 <div align="center">
